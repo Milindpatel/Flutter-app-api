@@ -1,14 +1,26 @@
 {
-    "name": "flutter-rest-api",
-    "main": "server.js",
-    "dependencies": {
-        "bcrypt": "^0.8.5",
-        "body-parser": "~1.9.2",
-        "express": "~4.9.8",
-        "jwt-simple": "^0.3.1",
-        "mongoose": "~4.2.4",
-        "morgan": "~1.5.0",
-        "passport": "^0.3.0",
-        "passport-jwt": "^1.2.1"
-    }
+  "name": "flutter-rest-api",
+  "version": "2.0.0",
+  "description": "Signup / login REST API with JWT for a Flutter app (Express + MongoDB)",
+  "private": true,
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.11.4",
+    "morgan": "^1.10.1"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.3.0",
+    "supertest": "^7.3.1",
+    "vitest": "^5.0.5"
+  }
 }
